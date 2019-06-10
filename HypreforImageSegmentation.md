@@ -14,7 +14,7 @@ Linux xvia.cudenver.edu 2.6.27.41-170.2.117.fc10.x86_64 #1 SMP Thu Dec 10 10:36:
 
 ## Hypre Installation ##
 
-For detailed instructions on installing Hypre consult the wiki page http://code.google.com/p/blopex/wiki/InstallingHypreDetailedInstructions.
+For detailed instructions on installing Hypre consult the wiki page https://github.com/lobpcg/blopex/wiki/InstallingHypreDetailedInstructions.
 
 For this example Hypre is compiled using Mpich2 and already existing BLAS/Lapack libraries. Also, the file ij.c in the Hypre test directory is replaced with one that eases using constraints when running the program. In the original file the constraint parameter searches for the Hypre files named 'vector' in the test directory, which is also the file that is written to when specifying the -vout parameter. To avoid any hazards or annoyances that could result from this, the modified file searches for the Hypre files named 'constraints'. Note that this swap must occur before Hypre is compiled. Also, if constraints aren't used at all the following "Orthonormalization of Residuals Failed" error seems to invariably occur, at least for this class of problem:
 ```
@@ -180,7 +180,7 @@ With:
                                                      "constraints" ),1);
 ```
 
-The complete setup for the installation used here is as follows:
+The complete setup for the installation used here is as follows (obsolete):
 
 ```
 >> tar xzvf hypre-2.6.0b.tar.gz
@@ -408,11 +408,6 @@ Now, back in the MATLAB terminal, run the following:
 ```
 
 Here back\_to\_image is a modified segment\_demo script, which uses the previous variables to carry out the conversion back into an image. With this the image has been segmented based on the computed fiedler vector and the segmented image has been written to a file along with an eigenvector image.
-
-Some examples of using this procedure can be found here:
-
-http://math.ucdenver.edu/~adougher/images/
-
 
 ## Additional Notes ##
 
