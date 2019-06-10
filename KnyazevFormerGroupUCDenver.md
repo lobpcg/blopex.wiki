@@ -1,5 +1,5 @@
 ## Current status ##
-The group leader, Andrew Knyazev, has moved to [MERL](http://www.merl.com) as of Fall 2012.
+The group leader, Andrew Knyazev, has retired from CU Denver in 2014.
 
 ## Members ##
 
